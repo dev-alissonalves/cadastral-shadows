@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cadastral-shadows"
+version = "1.0.0"
+description = "Built-up land outside the registered distribution network (cadastral shadows) and its validation for non-technical loss inspection"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+# Versions used for the paper (Python 3.14.4, GDAL 3.12.2): see requirements.txt
+dependencies = [
+  "numpy>=2.0", "pandas>=2.2", "scipy>=1.13", "matplotlib>=3.8", "pyyaml>=6.0",
+  "shapely>=2.0", "pyproj>=3.6", "geopandas>=1.0", "pyogrio>=0.9", "rasterio>=1.4",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+cadastral_shadows = ["plot_style.mplstyle"]

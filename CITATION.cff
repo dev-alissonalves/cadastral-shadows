@@ -1,0 +1,45 @@
+# TODO: add the DOIs of the paper and of the Zenodo release after they exist.
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper and the software."
+title: "cadastral-shadows: built-up land outside the registered distribution network"
+version: 1.0.0
+date-released: "2026-12-19"
+license: MIT
+repository-code: "https://github.com/dev-alissonalves/cadastral-shadows"
+type: software
+authors:
+  - family-names: "Alves"
+    given-names: "Álisson de Oliveira"
+    affiliation: "Federal University of Rio Grande do Norte (UFRN); SENAI Innovation Institute for Renewable Energies (ISI-ER)"
+keywords:
+  - non-technical losses
+  - illegal connections
+  - distribution network cadastre
+  - informal settlements
+  - MapBiomas
+  - BDGD
+preferred-citation:
+  type: article
+  title: "Feeder Non-Technical Losses and Cadastral-Shadow Susceptibility for Locating Informal Settlements: A Statewide Validation Against a Utility Cadastre"
+  journal: "Electric Power Systems Research"
+  authors:
+    - family-names: "Alves"
+      given-names: "Álisson de Oliveira"
+    - family-names: "Cho-Luck"
+      given-names: "Luiz Eduardo Nunes"
+    - family-names: "de Souza"
+      given-names: "Luisa Christina"
+    - family-names: "de Lima"
+      given-names: "Raniere Rodrigues Melo"
+    - family-names: "Teixeira"
+      given-names: "Carlos Augusto"
+    - family-names: "da Costa"
+      given-names: "Bruno Cesar Pereira"
+    - family-names: "de Siqueira"
+      given-names: "Marina"
+    - family-names: "Silva"
+      given-names: "Jesaias Carvalho Pereira"
+    - family-names: "Paradeda"
+      given-names: "Raul Benites"
+    - family-names: "Alsina"
+      given-names: "Pablo Javier"

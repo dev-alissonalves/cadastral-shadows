@@ -1,0 +1,7 @@
+target,strategy,cap1,cap5,cap10,auc,ci_main_lo,ci_main_hi,random_main_lo,random_main_hi
+settlements,shadow,0.1803,0.2367,0.2813,0.5704,0.0403,0.5281,0.0493,0.0507
+settlements,hierarchical,0.1057,0.1417,0.171,0.5643,0.0585,0.2583,0.0493,0.0507
+settlements,ntl,0.1718,0.4059,0.4781,0.7115,0.2647,0.5724,0.0493,0.0507
+complaints,shadow,0.0,0.0059,0.0118,0.3727,0.0,0.0145,0.0265,0.0738
+complaints,hierarchical,0.0029,0.0118,0.0177,0.3984,0.0026,0.0236,0.0265,0.0738
+complaints,ntl,0.0606,0.1711,0.2891,0.6611,0.1035,0.2354,0.0265,0.0738

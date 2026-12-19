@@ -1,0 +1,28 @@
+# Data are never versioned: public data are downloaded by scripts/00, utility
+# data are confidential and are not distributed.
+data/*
+!data/README.md
+outputs/
+config/config.yaml
+confidential/
+*confidential*
+*.tif
+*.tiff
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.gdb/
+*.gdb.zip
+*.zip
+*.xlsx
+*.xls
+*.parquet
+.env
+.env.*
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/

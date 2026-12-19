@@ -1,0 +1,37 @@
+# Copy to config/config.yaml and edit. Relative paths are resolved against the
+# repository root. Nothing under data/ or outputs/ is versioned.
+seed: 42
+
+paths:
+  # --- public data (scripts/00_download_public_data.py) ---
+  bdgd: /vsizip/data/public/Cemig-D_4950_2023-12-31_V11_20250315-1513.gdb.zip/Cemig-D_4950_2023-12-31_V11_20250315-1513.gdb
+  boundary: data/public/MG_UF_2023.shp            # IBGE state boundary of Minas Gerais
+  mapbiomas: data/public/mapbiomas_10m_2023.tif   # MapBiomas 10 m (Collection 4), year 2023 (manual download)
+  # --- derived (scripts/01) ---
+  poles: data/derived/poles_with_customers.gpkg
+  # --- utility data, NOT distributed (needed only by scripts/03 and 04) ---
+  settlements: data/confidential/settlements.gpkg    # polygons of known informal settlements
+  complaints: data/confidential/complaints.csv       # columns: lat, long (WGS84)
+  feeder_losses: data/confidential/feeder_losses.csv # columns: feeder, ntl_pct, eligible
+  split: null                # optional CSV (substation, group); if null it is drawn from `seed`
+  # --- outputs ---
+  outputs: outputs
+  results: results
+
+params:
+  crs_equal_area: "EPSG:10857"   # SIRGAS 2000 / Brazil Albers (equal area)
+  grid_resolution_m: 10
+  urban_class: 24                # MapBiomas "urban area" class
+  min_customers: 1               # pole kept if it has >= 1 consumer unit
+  urban_buffer_m: 80             # cadastral zone, urban poles: buffer ...
+  urban_erosion_m: 50            # ... then erosion of the union
+  rural_buffer_m: 30             # cadastral zone, rural poles
+  feeder_assign_max_dist_m: 250  # built-up cell -> feeder of the nearest pole within this distance
+  budgets: [0.01, 0.05, 0.10]    # fractions of built-up area inspected
+  main_budget: 0.05
+  random_draws: 1000
+  bootstrap_reps: 1000
+  min_feeder_built_up_km2: 0.1   # Spearman test: feeders with at least this built-up area
+  mv_radii_m: [50, 100, 150, 200]  # Appendix A
+  # Optional crop for a short test run: [xmin, ymin, xmax, ymax] in EPSG:4674 (lon/lat)
+  bbox: null

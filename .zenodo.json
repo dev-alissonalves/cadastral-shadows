@@ -1,0 +1,23 @@
+{
+  "title": "cadastral-shadows: built-up land outside the registered distribution network",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Code for the paper 'Feeder Non-Technical Losses and Cadastral-Shadow Susceptibility for Locating Informal Settlements: A Statewide Validation Against a Utility Cadastre' (Electric Power Systems Research). Maps built-up land outside the registered distribution network from MapBiomas and the public BDGD (ANEEL), and validates inspection rankings with capture curves. Utility data are not included.",
+  "creators": [
+    {
+      "name": "Alves, Álisson de Oliveira",
+      "affiliation": "Federal University of Rio Grande do Norte (UFRN); SENAI Innovation Institute for Renewable Energies (ISI-ER)"
+    }
+  ],
+  "keywords": [
+    "non-technical losses",
+    "illegal connections",
+    "distribution network cadastre",
+    "informal settlements",
+    "MapBiomas",
+    "BDGD"
+  ],
+  "grants": [],
+  "notes": "Supported by CEMIG (ANEEL R&D programme, grant PD-04950-D0664) and CAPES (Finance Code 001)."
+}
