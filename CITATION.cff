@@ -1,4 +1,4 @@
-# TODO: add the DOIs of the paper and of the Zenodo release after they exist.
+# TODO: add the DOI of the paper after publication.
 cff-version: 1.2.0
 message: "If you use this software, please cite the paper and the software."
 title: "cadastral-shadows: built-up land outside the registered distribution network"
@@ -7,6 +7,7 @@ date-released: "2026-12-19"
 license: MIT
 repository-code: "https://github.com/dev-alissonalves/cadastral-shadows"
 type: software
+doi: "10.5281/zenodo.25430683"
 authors:
   - family-names: "Alves"
     given-names: "Álisson de Oliveira"

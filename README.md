@@ -3,7 +3,12 @@
 Code for the paper *Feeder Non-Technical Losses and Cadastral-Shadow
 Susceptibility for Locating Informal Settlements: A Statewide Validation
 Against a Utility Cadastre* (submitted to *Electric Power Systems Research*).
-<!-- TODO: add the DOI of the paper and the Zenodo DOI of this release. -->
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25430682.svg)](https://doi.org/10.5281/zenodo.25430682)
+
+Archived on Zenodo: all versions [10.5281/zenodo.25430682](https://doi.org/10.5281/zenodo.25430682);
+v1.0.0 [10.5281/zenodo.25430683](https://doi.org/10.5281/zenodo.25430683).
+<!-- TODO: add the DOI of the paper after publication. -->
 
 A **cadastral shadow** is built-up land that lies outside the registered
 distribution network. The code:
